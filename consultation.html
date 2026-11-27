@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Consultation | Craftwell Interiors</title>
+  <meta name="description" content="Book an exclusive architectural interior design consultation with Craftwell Interiors. Select your property type, rooms, budget, and meeting preference.">
+
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg cw-navbar scrolled" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand cw-brand-logo" href="index.html">
+        <span class="cw-brand-name">CRAFTWELL</span>
+        <span class="cw-brand-tagline">Interiors & Architecture</span>
+      </a>
+
+      <button class="cw-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#cwMobileMenu" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end d-none d-lg-flex" id="navbarNav">
+        <ul class="navbar-nav align-items-center me-4">
+          <li class="nav-item"><a class="nav-link cw-nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link cw-nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link cw-nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link cw-nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link cw-nav-link" href="process.html">Process</a></li>
+          <li class="nav-item"><a class="nav-link cw-nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a href="consultation.html" class="btn btn-cw-primary cw-nav-btn active">
+          <span>Book a Consultation</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Offcanvas -->
+  <div class="offcanvas offcanvas-end cw-offcanvas" tabindex="-1" id="cwMobileMenu">
+    <div class="offcanvas-header p-4 pb-2">
+      <div class="cw-brand-logo">
+        <span class="cw-brand-name text-white">CRAFTWELL</span>
+        <span class="cw-brand-tagline">Interiors</span>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body p-4 pt-2">
+      <ul class="navbar-nav mb-4">
+        <li class="nav-item"><a class="nav-link cw-nav-link text-white" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link cw-nav-link text-white" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link cw-nav-link text-white" href="services.html">Our Services</a></li>
+        <li class="nav-item"><a class="nav-link cw-nav-link text-white" href="projects.html">Projects Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link cw-nav-link text-white" href="process.html">Our 6-Step Process</a></li>
+        <li class="nav-item"><a class="nav-link cw-nav-link text-white" href="contact.html">Contact Us</a></li>
+      </ul>
+      <a href="consultation.html" class="btn btn-cw-primary w-100 mb-4">Request Consultation</a>
+    </div>
+  </div>
+
+  <!-- Page Banner -->
+  <header class="cw-page-banner" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80');">
+    <div class="cw-page-banner-overlay"></div>
+    <div class="container cw-page-banner-content">
+      <div class="row">
+        <div class="col-lg-8">
+          <span class="cw-section-subtitle text-white">Exclusive Spatial Advisory</span>
+          <h1 class="cw-display-1 text-white mb-3">Book a Design Consultation</h1>
+          <p class="cw-lead text-white-50">
+            Tell us about your property and goals. Our Principal Design Architects will prepare a bespoke spatial preview and timeline for your session.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Consultation Booking Section -->
+  <section class="py-5 my-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="cw-form-card">
+            <div class="text-center max-w-700 mx-auto mb-5">
+              <span class="cw-section-subtitle justify-content-center">Tailored Discovery</span>
+              <h2 class="cw-section-title">Consultation Request Form</h2>
+              <p class="text-muted small">
+                Every magnificent interior begins with a thoughtful conversation. Complete the questionnaire below to secure your appointment slot.
+              </p>
+            </div>
+
+            <form class="cw-ajax-form needs-validation" data-form-type="Comprehensive Consultation Booking" novalidate>
+              <div class="row g-4">
+
+                <!-- Section A: Client Details -->
+                <div class="col-12">
+                  <h4 class="font-serif fs-4 border-bottom pb-2 mb-3 text-dark">
+                    <span class="text-warning me-2">01.</span>Your Contact Details
+                  </h4>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conFullName">Full Name <span class="text-danger">*</span></label>
+                    <input type="text" class="cw-form-control" id="conFullName" name="fullName" placeholder="e.g. Priya Sharma" required>
+                    <div class="cw-form-feedback">Please enter your name.</div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conEmail">Email Address <span class="text-danger">*</span></label>
+                    <input type="email" class="cw-form-control" id="conEmail" name="email" placeholder="priya@example.com" required>
+                    <div class="cw-form-feedback">Valid email required.</div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conPhone">Phone Number <span class="text-danger">*</span></label>
+                    <input type="tel" class="cw-form-control" id="conPhone" name="phone" placeholder="+91 98765 43210" pattern="[0-9+ -]{7,15}" required>
+                    <div class="cw-form-feedback">Valid phone required.</div>
+                  </div>
+                </div>
+
+                <!-- Section B: Property & Project Scope -->
+                <div class="col-12 mt-4">
+                  <h4 class="font-serif fs-4 border-bottom pb-2 mb-3 text-dark">
+                    <span class="text-warning me-2">02.</span>Property & Space Profile
+                  </h4>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conPropType">Property Type <span class="text-danger">*</span></label>
+                    <select class="cw-form-select" id="conPropType" name="propertyType" required>
+                      <option value="" disabled selected>Select property structure</option>
+                      <option value="Independent Luxury Villa / Bungalow">Independent Luxury Villa / Bungalow</option>
+                      <option value="Gated Community Row House">Gated Community Row House</option>
+                      <option value="Penthouse / Duplex Apartment">Penthouse / Duplex Apartment</option>
+                      <option value="Standard 3BHK / 4BHK Apartment">Standard 3BHK / 4BHK Apartment</option>
+                      <option value="Commercial Corporate Office">Commercial Corporate Office</option>
+                      <option value="Experiential Retail / Cafe">Experiential Retail / Cafe</option>
+                    </select>
+                    <div class="cw-form-feedback">Please select property type.</div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conLocation">Property Location / City <span class="text-danger">*</span></label>
+                    <input type="text" class="cw-form-control" id="conLocation" name="location" placeholder="e.g. Whitefield / Indiranagar / Bangalore" required>
+                    <div class="cw-form-feedback">Please enter property location.</div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conProjectType">Primary Discipline Required <span class="text-danger">*</span></label>
+                    <select class="cw-form-select" id="conProjectType" name="projectType" required>
+                      <option value="" disabled selected>Choose primary discipline</option>
+                      <option value="Full Home Turnkey Interior (Civil + Carpentry + Styling)">Full Home Turnkey Interior (Civil + Carpentry + Styling)</option>
+                      <option value="Modular Kitchen & Dining Architecture">Modular Kitchen & Dining Architecture</option>
+                      <option value="Living Room & Entertainment Lounge">Living Room & Entertainment Lounge</option>
+                      <option value="Master Bedroom Suite & Walk-in Wardrobe">Master Bedroom Suite & Walk-in Wardrobe</option>
+                      <option value="Executive Corporate Office">Executive Corporate Office</option>
+                      <option value="Custom Artisanal Furniture Commission">Custom Artisanal Furniture Commission</option>
+                    </select>
+                    <div class="cw-form-feedback">Please select discipline.</div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conBudget">Planned Investment Budget <span class="text-danger">*</span></label>
+                    <select class="cw-form-select" id="conBudget" name="budget" required>
+                      <option value="" disabled selected>Select estimated budget</option>
+                      <option value="₹20 Lakhs – ₹40 Lakhs">₹20 Lakhs – ₹40 Lakhs</option>
+                      <option value="₹40 Lakhs – ₹75 Lakhs">₹40 Lakhs – ₹75 Lakhs</option>
+                      <option value="₹75 Lakhs – ₹1.5 Crore">₹75 Lakhs – ₹1.5 Crore</option>
+                      <option value="₹1.5 Crore+ (Ultra Luxury)">₹1.5 Crore+ (Ultra Luxury)</option>
+                    </select>
+                    <div class="cw-form-feedback">Please select budget tier.</div>
+                  </div>
+                </div>
+
+                <!-- Section C: Consultation Format & Appointment -->
+                <div class="col-12 mt-4">
+                  <h4 class="font-serif fs-4 border-bottom pb-2 mb-3 text-dark">
+                    <span class="text-warning me-2">03.</span>Meeting Preference
+                  </h4>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label">Consultation Format</label>
+                    <div class="d-flex flex-column gap-2">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="format" id="formatStudio" value="Studio Visit (Indiranagar, Bangalore)" checked>
+                        <label class="form-check-label small" for="formatStudio">
+                          <strong>Studio Visit:</strong> Touch material library & 3D demo at our Indiranagar Studio
+                        </label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="format" id="formatSite" value="On-Site Consultation (At Your Property)">
+                        <label class="form-check-label small" for="formatSite">
+                          <strong>On-Site Walkthrough:</strong> Our architect visits your ongoing villa or apartment
+                        </label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="format" id="formatVirtual" value="Virtual 3D Video Call">
+                        <label class="form-check-label small" for="formatVirtual">
+                          <strong>Virtual Video Conference:</strong> For outstation or NRI clients
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conDate">Preferred Date</label>
+                    <input type="date" class="cw-form-control" id="conDate" name="preferredDate">
+                    <small class="text-muted d-block mt-1">Our coordinator will confirm exact time availability.</small>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="cw-form-group">
+                    <label class="cw-form-label" for="conMessage">Specific Design Aspirations or Notes</label>
+                    <textarea class="cw-form-control" id="conMessage" name="message" rows="3" placeholder="Tell us if you have floor plans ready, specific aesthetic preferences (e.g. minimalist, classical), or target move-in dates..."></textarea>
+                  </div>
+                </div>
+
+                <div class="col-12 text-center mt-3">
+                  <button type="submit" class="btn btn-cw-primary px-5 py-3">
+                    <span>Confirm Consultation Request</span>
+                    <i class="bi bi-calendar2-check ms-2"></i>
+                  </button>
+                  <p class="text-muted small mt-2">
+                    Zero obligation. Complimentary 45-minute spatial advisory session.
+                  </p>
+                </div>
+
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="cw-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="cw-brand-logo mb-3">
+            <span class="cw-brand-name text-white">CRAFTWELL INTERIORS</span>
+            <span class="cw-brand-tagline">Crafting Spaces. Creating Experiences.</span>
+          </div>
+          <p class="text-secondary small mb-4">
+            Bespoke residential, villa, and commercial architecture atelier.
+          </p>
+          <div class="cw-social-links">
+            <a href="https://instagram.com/craftwellinteriors" target="_blank" class="cw-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="https://pinterest.com/craftwellinteriors" target="_blank" class="cw-social-btn"><i class="bi bi-pinterest"></i></a>
+            <a href="https://linkedin.com/company/craftwell-interiors" target="_blank" class="cw-social-btn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://facebook.com/craftwellinteriors" target="_blank" class="cw-social-btn"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="cw-footer-title">Explore</h4>
+          <ul class="cw-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Studio</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="projects.html">Portfolio</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="cw-footer-title">Disciplines</h4>
+          <ul class="cw-footer-links">
+            <li><a href="services.html#residential">Residential Design</a></li>
+            <li><a href="services.html#kitchen">Modular Kitchens</a></li>
+            <li><a href="services.html#living">Living Room Suites</a></li>
+            <li><a href="services.html#bedroom">Master Bedrooms</a></li>
+            <li><a href="services.html#turnkey">Full Turnkey Solutions</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h4 class="cw-footer-title">Contact</h4>
+          <p class="small text-secondary mb-2"><i class="bi bi-telephone text-warning me-2"></i><span class="cw-dyn-phone">+91 98765 43210</span></p>
+          <p class="small text-secondary mb-2"><i class="bi bi-envelope text-warning me-2"></i><span class="cw-dyn-email">enquiry@craftwellinteriors.com</span></p>
+          <p class="small text-secondary mb-3"><i class="bi bi-geo-alt text-warning me-2"></i><span class="cw-dyn-address">Studio 402, The Artisan Boulevard, Bangalore</span></p>
+          <a href="https://wa.me/919876543210" target="_blank" class="btn btn-outline-success btn-sm w-100 cw-dyn-whatsapp text-white border-success">
+            <i class="bi bi-whatsapp me-2"></i>WhatsApp Us
+          </a>
+        </div>
+      </div>
+      <div class="cw-footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-0 text-secondary">&copy; 2026 CRAFTWELL INTERIORS. All Rights Reserved.</p>
+        <div class="d-flex gap-4">
+          <a href="sitemap.xml" class="text-secondary">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Confirmation Modal for Form Submissions -->
+  <div class="modal fade" id="cw-submission-modal" tabindex="-1" aria-labelledby="cwModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white border-secondary">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title font-serif text-warning" id="cwModalTitle">
+            <i class="bi bi-check-circle-fill me-2 text-success"></i>Consultation Requested
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body py-4">
+          <p class="mb-3">
+            Thank you for requesting an architectural consultation with <strong>Craftwell Interiors</strong>. Your preferred time and spatial brief have been recorded.
+          </p>
+          <p class="small text-secondary mb-4">
+            Would you like to fast-track your booking directly with our Senior Architectural Coordinator via WhatsApp?
+          </p>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-success w-100 cw-modal-wa-btn py-2">
+            <i class="bi bi-whatsapp me-2"></i>Confirm via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
